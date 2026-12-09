@@ -5,6 +5,7 @@ Organization-level GitHub configuration, public profile, and shared repository c
 ## Contents
 
 - [`profile/README.md`](./profile/README.md) — Public GitHub organization profile displayed at [https://github.com/AionSpace](https://github.com/AionSpace).
+- [`profile/assets/aion-logo.png`](./profile/assets/aion-logo.png) — Public AION ecosystem logo (`1024×1024` transparent PNG).
 - [`SECURITY.md`](./SECURITY.md) — Organization-wide security posture and vulnerability reporting policy.
 
 ## Scope & Disclosure Rules

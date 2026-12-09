@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/aion-logo.png" alt="AION" width="220" />
+</p>
+
 # AionSpace
 
 *Intelligence evolves. Principles endure.*
